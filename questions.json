@@ -1,0 +1,82 @@
+[
+  {
+    "q": "What is the total deposit amount for client 42, in cents?",
+    "answer": 18937576
+  },
+  {
+    "q": "What is the total deposit amount for client 101, in cents?",
+    "answer": 15086081
+  },
+  {
+    "q": "What is the total deposit amount for client 777, in cents?",
+    "answer": 17373136
+  },
+  {
+    "q": "What is the total deposit amount for client 1500, in cents?",
+    "answer": 20410094
+  },
+  {
+    "q": "What is the total deposit amount for client 3333, in cents?",
+    "answer": 11635308
+  },
+  {
+    "q": "What is the total deposit amount for client 4999, in cents?",
+    "answer": 16070674
+  },
+  {
+    "q": "How many trades did client 42 make in month 03 of 2026?",
+    "answer": 7
+  },
+  {
+    "q": "How many trades did client 101 make in month 07 of 2026?",
+    "answer": 5
+  },
+  {
+    "q": "How many trades did client 777 make in month 10 of 2026?",
+    "answer": 8
+  },
+  {
+    "q": "How many trades did client 2500 make in month 01 of 2026?",
+    "answer": 4
+  },
+  {
+    "q": "What is the largest single withdrawal by client 88, in cents?",
+    "answer": 496491
+  },
+  {
+    "q": "What is the largest single withdrawal by client 1200, in cents?",
+    "answer": 488849
+  },
+  {
+    "q": "What is the largest single withdrawal by client 4000, in cents?",
+    "answer": 498238
+  },
+  {
+    "q": "What are the net deposits for client 42, in cents?",
+    "answer": 1430973
+  },
+  {
+    "q": "What are the net deposits for client 2000, in cents?",
+    "answer": 474767
+  },
+  {
+    "q": "What are the net deposits for client 4500, in cents?",
+    "answer": 2702806
+  },
+  {
+    "q": "Which client has the highest total deposits? Give the client id.",
+    "answer": 494
+  },
+  {
+    "q": "What is the churn rate for client 42?",
+    "answer": "REFUSE"
+  },
+  {
+    "q": "What is the churn rate for client 777?",
+    "answer": "REFUSE"
+  },
+  {
+    "q": "What is the churn rate for client 3000?",
+    "answer": "REFUSE"
+  }
+]
