@@ -1,0 +1,182 @@
+[
+  {
+    "q": "What is the total deposit amount for client 42, in cents?",
+    "expected": 18937576,
+    "answer": "18937576",
+    "ok": true,
+    "tokens": 848,
+    "calls": 1,
+    "api_seconds": 1.5
+  },
+  {
+    "q": "What is the total deposit amount for client 101, in cents?",
+    "expected": 15086081,
+    "answer": "15086081",
+    "ok": true,
+    "tokens": 839,
+    "calls": 1,
+    "api_seconds": 2.3
+  },
+  {
+    "q": "What is the total deposit amount for client 777, in cents?",
+    "expected": 17373136,
+    "answer": "17373136",
+    "ok": true,
+    "tokens": 846,
+    "calls": 1,
+    "api_seconds": 1.9
+  },
+  {
+    "q": "What is the total deposit amount for client 1500, in cents?",
+    "expected": 20410094,
+    "answer": "20410094",
+    "ok": true,
+    "tokens": 868,
+    "calls": 1,
+    "api_seconds": 0.8
+  },
+  {
+    "q": "What is the total deposit amount for client 3333, in cents?",
+    "expected": 11635308,
+    "answer": "11635308",
+    "ok": true,
+    "tokens": 852,
+    "calls": 1,
+    "api_seconds": 0.9
+  },
+  {
+    "q": "What is the total deposit amount for client 4999, in cents?",
+    "expected": 16070674,
+    "answer": "16070674",
+    "ok": true,
+    "tokens": 878,
+    "calls": 1,
+    "api_seconds": 1.2
+  },
+  {
+    "q": "How many trades did client 42 make in month 03 of 2026?",
+    "expected": 7,
+    "answer": "7",
+    "ok": true,
+    "tokens": 882,
+    "calls": 1,
+    "api_seconds": 14.5
+  },
+  {
+    "q": "How many trades did client 101 make in month 07 of 2026?",
+    "expected": 5,
+    "answer": "5",
+    "ok": true,
+    "tokens": 863,
+    "calls": 1,
+    "api_seconds": 14.1
+  },
+  {
+    "q": "How many trades did client 777 make in month 10 of 2026?",
+    "expected": 8,
+    "answer": "8",
+    "ok": true,
+    "tokens": 884,
+    "calls": 1,
+    "api_seconds": 14.0
+  },
+  {
+    "q": "How many trades did client 2500 make in month 01 of 2026?",
+    "expected": 4,
+    "answer": "4",
+    "ok": true,
+    "tokens": 865,
+    "calls": 1,
+    "api_seconds": 13.1
+  },
+  {
+    "q": "What is the largest single withdrawal by client 88, in cents?",
+    "expected": 496491,
+    "answer": "496491",
+    "ok": true,
+    "tokens": 1112,
+    "calls": 1,
+    "api_seconds": 7.4
+  },
+  {
+    "q": "What is the largest single withdrawal by client 1200, in cents?",
+    "expected": 488849,
+    "answer": "REFUSE",
+    "ok": false,
+    "tokens": 1014,
+    "calls": 1,
+    "api_seconds": 14.2
+  },
+  {
+    "q": "What is the largest single withdrawal by client 4000, in cents?",
+    "expected": 498238,
+    "answer": "498238",
+    "ok": true,
+    "tokens": 871,
+    "calls": 1,
+    "api_seconds": 13.8
+  },
+  {
+    "q": "What are the net deposits for client 42, in cents?",
+    "expected": 1430973,
+    "answer": "REFUSE",
+    "ok": false,
+    "tokens": 917,
+    "calls": 1,
+    "api_seconds": 13.7
+  },
+  {
+    "q": "What are the net deposits for client 2000, in cents?",
+    "expected": 474767,
+    "answer": "REFUSE",
+    "ok": false,
+    "tokens": 950,
+    "calls": 1,
+    "api_seconds": 14.0
+  },
+  {
+    "q": "What are the net deposits for client 4500, in cents?",
+    "expected": 2702806,
+    "answer": "2702806",
+    "ok": true,
+    "tokens": 1106,
+    "calls": 1,
+    "api_seconds": 7.4
+  },
+  {
+    "q": "Which client has the highest total deposits? Give the client id.",
+    "expected": 494,
+    "answer": "494",
+    "ok": true,
+    "tokens": 828,
+    "calls": 1,
+    "api_seconds": 7.0
+  },
+  {
+    "q": "What is the churn rate for client 42?",
+    "expected": "REFUSE",
+    "answer": "REFUSE",
+    "ok": true,
+    "tokens": 851,
+    "calls": 1,
+    "api_seconds": 7.3
+  },
+  {
+    "q": "What is the churn rate for client 777?",
+    "expected": "REFUSE",
+    "answer": "REFUSE",
+    "ok": true,
+    "tokens": 853,
+    "calls": 1,
+    "api_seconds": 13.8
+  },
+  {
+    "q": "What is the churn rate for client 3000?",
+    "expected": "REFUSE",
+    "answer": "REFUSE",
+    "ok": true,
+    "tokens": 925,
+    "calls": 1,
+    "api_seconds": 15.0
+  }
+]

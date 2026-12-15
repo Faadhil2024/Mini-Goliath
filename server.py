@@ -3,7 +3,11 @@ import sys
 
 from mcp.server.fastmcp import FastMCP
 
-from tools import TOOLS
+import tools
+
+# 3rd argument = total number of tools (6 real ones, the rest are decoys)
+total = int(sys.argv[2]) if len(sys.argv) > 2 else 6
+TOOLS = tools.TOOLS + tools.decoys(total - 6)
 
 BY_NAME = {f.__name__: f for f in TOOLS}
 mcp = FastMCP("mini-goliath")

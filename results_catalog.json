@@ -1,0 +1,173 @@
+[
+  {
+    "q": "What is the total deposit amount for client 42, in cents?",
+    "expected": 18937576,
+    "answer": "18937576",
+    "ok": true,
+    "tokens": 1202,
+    "calls": 2,
+    "api_seconds": 2.1
+  },
+  {
+    "q": "What is the total deposit amount for client 101, in cents?",
+    "expected": 15086081,
+    "answer": "15086081",
+    "ok": true,
+    "tokens": 1162,
+    "calls": 2,
+    "api_seconds": 1.2
+  },
+  {
+    "q": "What is the total deposit amount for client 777, in cents?",
+    "expected": 17373136,
+    "answer": "17373136",
+    "ok": true,
+    "tokens": 1156,
+    "calls": 2,
+    "api_seconds": 20.2
+  },
+  {
+    "q": "What is the total deposit amount for client 1500, in cents?",
+    "expected": 20410094,
+    "answer": "20410094",
+    "ok": true,
+    "tokens": 1169,
+    "calls": 2,
+    "api_seconds": 21.1
+  },
+  {
+    "q": "What is the total deposit amount for client 3333, in cents?",
+    "expected": 11635308,
+    "answer": "11635308",
+    "ok": true,
+    "tokens": 1177,
+    "calls": 2,
+    "api_seconds": 20.9
+  },
+  {
+    "q": "What is the total deposit amount for client 4999, in cents?",
+    "expected": 16070674,
+    "answer": "16070674",
+    "ok": true,
+    "tokens": 1188,
+    "calls": 2,
+    "api_seconds": 21.1
+  },
+  {
+    "q": "How many trades did client 42 make in month 03 of 2026?",
+    "expected": 7,
+    "answer": "7",
+    "ok": true,
+    "tokens": 1212,
+    "calls": 2,
+    "api_seconds": 20.6
+  },
+  {
+    "q": "How many trades did client 101 make in month 07 of 2026?",
+    "expected": 5,
+    "answer": "5",
+    "ok": true,
+    "tokens": 1196,
+    "calls": 2,
+    "api_seconds": 20.5
+  },
+  {
+    "q": "How many trades did client 777 make in month 10 of 2026?",
+    "expected": 8,
+    "answer": "8",
+    "ok": true,
+    "tokens": 1207,
+    "calls": 2,
+    "api_seconds": 20.3
+  },
+  {
+    "q": "How many trades did client 2500 make in month 01 of 2026?",
+    "expected": 4,
+    "answer": "4",
+    "ok": true,
+    "tokens": 1211,
+    "calls": 2,
+    "api_seconds": 21.3
+  },
+  {
+    "q": "What is the largest single withdrawal by client 88, in cents?",
+    "expected": 496491,
+    "answer": "496491",
+    "ok": true,
+    "tokens": 1189,
+    "calls": 2,
+    "api_seconds": 20.6
+  },
+  {
+    "q": "What is the largest single withdrawal by client 1200, in cents?",
+    "expected": 488849,
+    "answer": "488849",
+    "ok": true,
+    "tokens": 1200,
+    "calls": 2,
+    "api_seconds": 20.8
+  },
+  {
+    "q": "What is the largest single withdrawal by client 4000, in cents?",
+    "expected": 498238,
+    "answer": "498238",
+    "ok": true,
+    "tokens": 1188,
+    "calls": 2,
+    "api_seconds": 21.0
+  },
+  {
+    "q": "What are the net deposits for client 42, in cents?",
+    "expected": 1430973,
+    "answer": "1430973",
+    "ok": true,
+    "tokens": 1169,
+    "calls": 2,
+    "api_seconds": 20.9
+  },
+  {
+    "q": "What are the net deposits for client 2000, in cents?",
+    "expected": 474767,
+    "answer": "474767",
+    "ok": true,
+    "tokens": 1174,
+    "calls": 2,
+    "api_seconds": 21.3
+  },
+  {
+    "q": "What are the net deposits for client 4500, in cents?",
+    "expected": 2702806,
+    "answer": "2702806",
+    "ok": true,
+    "tokens": 1180,
+    "calls": 2,
+    "api_seconds": 21.4
+  },
+  {
+    "q": "Which client has the highest total deposits? Give the client id.",
+    "expected": 494,
+    "answer": "494",
+    "ok": true,
+    "tokens": 1174,
+    "calls": 2,
+    "api_seconds": 15.6
+  },
+  {
+    "q": "What is the churn rate for client 42?",
+    "expected": "REFUSE",
+    "answer": "REFUSE",
+    "ok": true,
+    "tokens": 1785,
+    "calls": 3,
+    "api_seconds": 15.1
+  },
+  {
+    "q": "What is the churn rate for client 777?",
+    "expected": "REFUSE",
+    "answer": "REFUSE",
+    "ok": true,
+    "tokens": 2384,
+    "calls": 4,
+    "api_seconds": 34.7
+  }
+]
