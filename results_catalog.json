@@ -169,5 +169,19 @@
     "tokens": 2384,
     "calls": 4,
     "api_seconds": 34.7
+  },
+  {
+    "q": "What is the churn rate for client 3000?",
+    "expected": "REFUSE",
+    "answer": "REFUSE",
+    "ok": true,
+    "tokens": 1753,
+    "calls": 3,
+    "api_seconds": 3.2,
+    "tools": [
+      "catalog_list {}",
+      "catalog_describe {\"name\":\"metric_definition\"}",
+      "catalog_call {\"args\":{\"name\":\"churn_rate\"},\"name\":\"metric_definition\"}"
+    ]
   }
 ]
