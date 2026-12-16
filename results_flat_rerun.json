@@ -1,0 +1,40 @@
+[
+  {
+    "q": "What is the largest single withdrawal by client 1200, in cents?",
+    "expected": 488849,
+    "answer": "488849",
+    "ok": true,
+    "tokens": 864,
+    "calls": 1,
+    "api_seconds": 1.0,
+    "tools": [
+      "client_largest_withdrawal {\"client_id\":1200}"
+    ]
+  },
+  {
+    "q": "What are the net deposits for client 42, in cents?",
+    "expected": 1430973,
+    "answer": "1430973",
+    "ok": true,
+    "tokens": 1314,
+    "calls": 2,
+    "api_seconds": 7.5,
+    "tools": [
+      "metric_definition {\"name\":\"net deposits\"}",
+      "client_net_deposits {\"client_id\":42}"
+    ]
+  },
+  {
+    "q": "What are the net deposits for client 2000, in cents?",
+    "expected": 474767,
+    "answer": "REFUSE",
+    "ok": false,
+    "tokens": 1345,
+    "calls": 2,
+    "api_seconds": 20.1,
+    "tools": [
+      "client_net_deposits {\"client_id\":2000}",
+      "metric_definition {\"name\":\"client_net_deposits\"}"
+    ]
+  }
+]

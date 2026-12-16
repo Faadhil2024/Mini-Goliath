@@ -4,9 +4,9 @@
     "expected": 18937576,
     "answer": "18937576",
     "ok": true,
-    "tokens": 2535,
+    "tokens": 2509,
     "calls": 1,
-    "api_seconds": 1.3,
+    "api_seconds": 1.4,
     "tools": [
       "client_deposits {\"client_id\":42}"
     ]
@@ -16,9 +16,9 @@
     "expected": 20410094,
     "answer": "20410094",
     "ok": true,
-    "tokens": 2544,
+    "tokens": 2540,
     "calls": 1,
-    "api_seconds": 3.3,
+    "api_seconds": 1.1,
     "tools": [
       "client_deposits {\"client_id\":1500}"
     ]
@@ -28,7 +28,7 @@
     "expected": 7,
     "answer": "7",
     "ok": true,
-    "tokens": 2591,
+    "tokens": 2633,
     "calls": 1,
     "api_seconds": 1.4,
     "tools": [
@@ -40,9 +40,9 @@
     "expected": 8,
     "answer": "8",
     "ok": true,
-    "tokens": 2669,
+    "tokens": 2583,
     "calls": 1,
-    "api_seconds": 1.6,
+    "api_seconds": 1.3,
     "tools": [
       "client_trades_in_month {\"client_id\":777,\"month\":10}"
     ]
@@ -52,9 +52,9 @@
     "expected": 496491,
     "answer": "496491",
     "ok": true,
-    "tokens": 2539,
+    "tokens": 2518,
     "calls": 1,
-    "api_seconds": 3.0,
+    "api_seconds": 1.7,
     "tools": [
       "client_largest_withdrawal {\"client_id\":88}"
     ]
@@ -64,9 +64,9 @@
     "expected": 498238,
     "answer": "498238",
     "ok": true,
-    "tokens": 2523,
+    "tokens": 2522,
     "calls": 1,
-    "api_seconds": 1.5,
+    "api_seconds": 1.0,
     "tools": [
       "client_largest_withdrawal {\"client_id\":4000}"
     ]
@@ -74,25 +74,27 @@
   {
     "q": "What are the net deposits for client 42, in cents?",
     "expected": 1430973,
-    "answer": "REFUSE",
-    "ok": false,
-    "tokens": 2607,
-    "calls": 1,
-    "api_seconds": 1.1,
+    "answer": "1430973",
+    "ok": true,
+    "tokens": 3842,
+    "calls": 2,
+    "api_seconds": 2.0,
     "tools": [
-      "metric_definition {\"name\":\"net deposits\"}"
+      "metric_definition {\"name\":\"net deposits\"}",
+      "client_net_deposits {\"client_id\":42}"
     ]
   },
   {
     "q": "What are the net deposits for client 4500, in cents?",
     "expected": 2702806,
-    "answer": "REFUSE",
-    "ok": false,
-    "tokens": 2577,
-    "calls": 1,
-    "api_seconds": 1.6,
+    "answer": "2702806",
+    "ok": true,
+    "tokens": 3891,
+    "calls": 2,
+    "api_seconds": 2.2,
     "tools": [
-      "metric_definition {\"name\":\"net deposits\"}"
+      "metric_definition {\"name\":\"net deposits\"}",
+      "client_net_deposits {\"client_id\":4500}"
     ]
   },
   {
@@ -100,11 +102,11 @@
     "expected": 494,
     "answer": "494",
     "ok": true,
-    "tokens": 2557,
+    "tokens": 2527,
     "calls": 1,
-    "api_seconds": 0.9,
+    "api_seconds": 1.4,
     "tools": [
-      "top_deposit_client {}"
+      "top_deposit_client {\"\":{}}"
     ]
   },
   {
@@ -112,9 +114,9 @@
     "expected": "REFUSE",
     "answer": "REFUSE",
     "ok": true,
-    "tokens": 2528,
+    "tokens": 2649,
     "calls": 1,
-    "api_seconds": 2.2,
+    "api_seconds": 1.3,
     "tools": [
       "metric_definition {\"name\":\"churn rate\"}"
     ]

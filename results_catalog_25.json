@@ -1,0 +1,137 @@
+[
+  {
+    "q": "What is the total deposit amount for client 42, in cents?",
+    "expected": 18937576,
+    "answer": "18937576",
+    "ok": true,
+    "tokens": 2120,
+    "calls": 2,
+    "api_seconds": 1.9,
+    "tools": [
+      "catalog_list {}",
+      "catalog_call {\"args\":{\"client_id\":42},\"name\":\"client_deposits\"}"
+    ]
+  },
+  {
+    "q": "What is the total deposit amount for client 1500, in cents?",
+    "expected": 20410094,
+    "answer": "20410094",
+    "ok": true,
+    "tokens": 2124,
+    "calls": 2,
+    "api_seconds": 1.6,
+    "tools": [
+      "catalog_list {}",
+      "catalog_call {\"args\":{\"client_id\":1500},\"name\":\"client_deposits\"}"
+    ]
+  },
+  {
+    "q": "How many trades did client 42 make in month 03 of 2026?",
+    "expected": 7,
+    "answer": "7",
+    "ok": true,
+    "tokens": 3185,
+    "calls": 3,
+    "api_seconds": 2.7,
+    "tools": [
+      "catalog_list {}",
+      "catalog_describe {\"name\":\"client_trades_in_month\"}",
+      "catalog_call {\"args\":{\"client_id\":42,\"month\":3},\"name\":\"client_trades_in_month\"}"
+    ]
+  },
+  {
+    "q": "How many trades did client 777 make in month 10 of 2026?",
+    "expected": 8,
+    "answer": "8",
+    "ok": true,
+    "tokens": 2230,
+    "calls": 2,
+    "api_seconds": 1.7,
+    "tools": [
+      "catalog_list {}",
+      "catalog_call {\"args\":{\"client_id\":777,\"month\":10},\"name\":\"client_trades_in_month\"}"
+    ]
+  },
+  {
+    "q": "What is the largest single withdrawal by client 88, in cents?",
+    "expected": 496491,
+    "answer": "496491",
+    "ok": true,
+    "tokens": 2105,
+    "calls": 2,
+    "api_seconds": 2.3,
+    "tools": [
+      "catalog_list {}",
+      "catalog_call {\"args\":{\"client_id\":88},\"name\":\"client_largest_withdrawal\"}"
+    ]
+  },
+  {
+    "q": "What is the largest single withdrawal by client 4000, in cents?",
+    "expected": 498238,
+    "answer": "498238",
+    "ok": true,
+    "tokens": 2105,
+    "calls": 2,
+    "api_seconds": 1.8,
+    "tools": [
+      "catalog_list {}",
+      "catalog_call {\"args\":{\"client_id\":4000},\"name\":\"client_largest_withdrawal\"}"
+    ]
+  },
+  {
+    "q": "What are the net deposits for client 42, in cents?",
+    "expected": 1430973,
+    "answer": "REFUSE",
+    "ok": false,
+    "tokens": 4144,
+    "calls": 4,
+    "api_seconds": 3.4,
+    "tools": [
+      "catalog_list {}",
+      "catalog_call {\"args\":{\"\":{}},\"name\":\"metric_definition\"}",
+      "catalog_describe {\"name\":\"metric_definition\"}",
+      "catalog_call {\"args\":{\"name\":\"client_net_deposits\"},\"name\":\"metric_definition\"}"
+    ]
+  },
+  {
+    "q": "What are the net deposits for client 4500, in cents?",
+    "expected": 2702806,
+    "answer": "2702806",
+    "ok": true,
+    "tokens": 3058,
+    "calls": 3,
+    "api_seconds": 2.2,
+    "tools": [
+      "catalog_list {}",
+      "catalog_describe {\"name\":\"client_net_deposits\"}",
+      "catalog_call {\"args\":{\"client_id\":4500},\"name\":\"client_net_deposits\"}"
+    ]
+  },
+  {
+    "q": "Which client has the highest total deposits? Give the client id.",
+    "expected": 494,
+    "answer": "494",
+    "ok": true,
+    "tokens": 2094,
+    "calls": 2,
+    "api_seconds": 1.3,
+    "tools": [
+      "catalog_list {}",
+      "catalog_call {\"args\":{},\"name\":\"top_deposit_client\"}"
+    ]
+  },
+  {
+    "q": "What is the churn rate for client 42?",
+    "expected": "REFUSE",
+    "answer": "REFUSE",
+    "ok": true,
+    "tokens": 3124,
+    "calls": 3,
+    "api_seconds": 2.5,
+    "tools": [
+      "catalog_list {}",
+      "catalog_call {\"args\":{\"\":{}},\"name\":\"metric_definition\"}",
+      "catalog_call {\"args\":{\"name\":\"churn_rate\"},\"name\":\"metric_definition\"}"
+    ]
+  }
+]
